@@ -1,0 +1,87 @@
+.profile-hero {
+  position: relative;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1rem;
+  background: linear-gradient(180deg, #0f1724 0%, #101827 60%);
+  color: #fff;
+  overflow: hidden;
+}
+
+.profile-watermark {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 6rem;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.06);
+  letter-spacing: 0.5rem;
+  pointer-events: none;
+  user-select: none;
+}
+
+.profile-card {
+  position: relative;
+  width: 100%;
+  max-width: 720px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+  padding: 2rem;
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+  z-index: 2;
+  text-align: left;
+}
+
+.card-title {
+  margin: 0 0 1rem 0;
+  color: #fff;
+  font-size: 1.5rem;
+}
+
+.form-row {
+  margin-bottom: 0.75rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-row label {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.8);
+  margin-bottom: 0.35rem;
+}
+
+.form-row input {
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(0,0,0,0.35);
+  color: #fff;
+  outline: none;
+  transition: box-shadow 150ms ease, transform 120ms ease;
+}
+
+.form-row input:focus {
+  box-shadow: 0 6px 18px rgba(99,102,241,0.12);
+  transform: translateY(-2px);
+  border-color: rgba(99,102,241,0.8);
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+@media (max-width: 640px) {
+  .profile-watermark {
+    font-size: 3rem;
+    top: 6%;
+  }
+  .profile-card { padding: 1rem; }
+  .two-col { grid-template-columns: 1fr; }
+}

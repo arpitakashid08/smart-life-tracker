@@ -1,0 +1,80 @@
+:root{
+  --app-max-width: 1280px;
+  --app-padding: 2rem;
+  --bg-gradient-1: radial-gradient(1200px 400px at 10% 10%, rgba(60,140,255,0.10) 0%, transparent 12%);
+  --bg-gradient-2: radial-gradient(1000px 400px at 90% 90%, rgba(30,100,220,0.10) 0%, transparent 12%);
+  --bg-gradient-3: linear-gradient(135deg, #dff4ff 0%, #cfe8ff 100%);
+  --nav-bg: #0b1220;
+  --nav-text: #fff;
+  --nav-link: #dfe8ff;
+  --card-bg: linear-gradient(180deg, #fff2f8 0%, #ffe6f2 100%);
+  --card-border: rgba(220,170,200,0.18);
+  --card-shadow: rgba(20,30,70,0.16);
+  --watermark: rgba(255,255,255,0.14);
+  --muted: #556;
+  --card-title: #1f2540;
+}
+
+
+.dark-theme {
+  --nav-bg: #07101a;
+  --nav-text: #e8f0ff;
+  --nav-link: #cfe8ff;
+  --card-bg: linear-gradient(180deg, #111216 0%, #0f1a26 100%);
+  --card-border: rgba(255,255,255,0.04);
+  --card-shadow: rgba(0,0,0,0.6);
+  --watermark: rgba(255,255,255,0.06);
+  --muted: #c6d3e6;
+  --card-title: #e6eefc;
+  background-color: #071026;
+}
+
+#root {
+  max-width: var(--app-max-width);
+  margin: 0 auto;
+  padding: var(--app-padding);
+  text-align: center;
+}
+
+
+body, html {
+  height: 100%;
+  background: var(--bg-gradient-1), var(--bg-gradient-2), var(--bg-gradient-3);
+  background-attachment: fixed;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
